@@ -2,9 +2,10 @@
 
 AI 做完的報告、圖卡或影片，先獨立檢查。有問題就退回修正，複驗通過後再由人核准。
 
-![獨立驗收 Agent 任務圖卡](assets/independent-review-agent.png)
-
-![扮黑臉 Skill 技能圖卡](assets/no-skipping-steps.png)
+<p align="center">
+  <img src="assets/independent-review-agent.png" alt="獨立驗收 Agent 任務圖卡" width="49%">
+  <img src="assets/no-skipping-steps.png" alt="扮黑臉 Skill 技能圖卡" width="49%">
+</p>
 
 ## 怎麼用
 
