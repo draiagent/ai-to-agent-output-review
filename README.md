@@ -15,6 +15,17 @@ AI 做完的報告、圖卡或影片，先獨立檢查。有問題就退回修�
 
 這是文件型 Agent 工作流程，可用兩個對話手動走一遍。從[週報示範](examples/weekly-report.md)開始。[社群文章〈AI 說「做完了」，你怎麼知道它沒漏做？〉](docs/blog.md)說明如何將同一套驗收流程用於週報、圖卡與影片。
 
+## VAE 系列專案
+
+| Repository | 核心定位 | 解決問題 |
+|---|---|---|
+| [ai-to-agent-vae](https://github.com/draiagent/ai-to-agent-vae) | VAE 核心方法論 | 如何設計 Agent 工程？ |
+| [ai-to-agent-vae-framework](https://github.com/draiagent/ai-to-agent-vae-framework) | VAE 通用工程框架 | 如何建立完整工程架構？ |
+| [ai-to-agent-vae-hybrid](https://github.com/draiagent/ai-to-agent-vae-hybrid) | VAE 混合式協作工程 | 如何實現雲地互補與資源配置？ |
+| [ai-to-agent-osd](https://github.com/draiagent/ai-to-agent-osd) | 多 Agent 協作決策模型 | 如何選擇協作模式？ |
+| [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
+| [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
+
 ## 發布資訊
 
 - 版本 v0.1.1，2026-12-06。
