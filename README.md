@@ -13,7 +13,7 @@ AI 做完的報告、圖卡或影片，先獨立檢查。有問題就退回修�
 2. 依 [Agent 任務規格](agent/AGENT.md) 收件及派審，在獨立對話提供 [扮黑臉 Skill](skills/no-skipping-steps/SKILL.md) 與交接資料。
 3. 依逐項報告安排修正、補件或送人工核准，並保留結果。
 
-這是文件型 Agent 工作流程，可用兩個對話手動走一遍。從[週報示範](examples/weekly-report.md)開始。[社群文章〈AI 說「做完了」，你怎麼知道它沒漏做？〉](docs/blog.md)說明如何將同一套驗收流程用於週報、圖卡與影片。
+這是文件型 Agent 工作流程，可用兩個對話手動走一遍。從[週報示範](examples/weekly-report.md)開始。v0.2 起依變更與風險決定驗收深度，見[驗收也要算成本](docs/review-economics.md)。[社群文章〈AI 說「做完了」，你怎麼知道它沒漏做？〉](docs/blog.md)說明如何將同一套驗收流程用於週報、圖卡與影片。
 
 ## VAE 系列專案
 
@@ -28,6 +28,6 @@ AI 做完的報告、圖卡或影片，先獨立檢查。有問題就退回修�
 
 ## 發布資訊
 
-- 版本 v0.1.1，2026-12-06。
-- [版本紀錄](CHANGELOG.md)、[貢獻指南](CONTRIBUTING.md)、[發布說明](docs/release-v0.1.1.md)及[授權](LICENSE)（保留所有權利）。
+- 版本 v0.2.0，2026-12-26。
+- [版本紀錄](CHANGELOG.md)、[貢獻指南](CONTRIBUTING.md)、[發布說明](docs/release-v0.2.0.md)及[授權](LICENSE)（保留所有權利）。
 - AI Coach 益力康陳董 x CGM Coach 血糖教練 | 2026 AI to Agent

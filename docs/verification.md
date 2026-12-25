@@ -7,4 +7,4 @@
 | Skill 相容性 | 通過 | 與前一個 Skill 專案逐位元組比對一致 |
 | 實際 Agent 執行 | 未驗證 | 週報為模擬示範 |
 | 授權 | 已決定 | 保留所有權利；Logo 與肖像不開放再利用 |
-| 遠端發布 | 已發布 | 公開 repo 與 v0.1.1 tag；未建立 v0.1.0 tag 與 GitHub Release |
+| 遠端發布 | 已發布 | 公開 repo 與 v0.1.1、v0.2.0 tag；未建立 v0.1.0 tag 與 GitHub Release |
